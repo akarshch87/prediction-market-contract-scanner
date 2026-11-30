@@ -1,0 +1,9 @@
+services:
+  scanner:
+    build: .
+    command: ["scan", "--db", "/data/kalshi.sqlite"]
+    volumes:
+      - scanner_data:/data
+
+volumes:
+  scanner_data:
