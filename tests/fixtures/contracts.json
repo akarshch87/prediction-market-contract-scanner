@@ -1,0 +1,4 @@
+[
+  {"ticker":"VALID-1","event_ticker":"VALID","title":"Will rain occur on 2026-09-21?","subtitle":"","yes_subtitle":"Yes","no_subtitle":"No","rules_primary":"Resolves yes if rain occurs on 2026-09-21.","open_time":"2026-01-01T00:00:00Z","close_time":"2026-09-20T00:00:00Z","expiration_time":"2026-09-21T00:00:00Z","status":"open"},
+  {"ticker":"BAD-DATE","event_ticker":"BAD","title":"Synthetic explicit expiry mismatch","subtitle":"","yes_subtitle":"Yes","no_subtitle":"No","rules_primary":"Expiration is 2026-09-21.","open_time":"2026-01-01T00:00:00Z","close_time":"2026-09-20T00:00:00Z","expiration_time":"2026-09-23T00:00:00Z","status":"open"}
+]
