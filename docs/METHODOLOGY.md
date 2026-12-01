@@ -16,4 +16,4 @@ The provider interface isolates model choice. Structured output is validated, co
 
 ## Evaluation
 
-Manually label a frozen sample before measuring. Compute precision, recall, F1, false positives, false negatives, and confusion matrix. Manual-review reduction is a workload metric defined as `1 - reviewed_candidates / baseline_candidates`; it must be reported alongside recall so queue reduction cannot hide missed issues.
+Manually label a frozen sample before measuring. Compute precision, recall, F1, false positives, false negatives, and confusion matrix. Reduction in manual review is a workload metric defined as `1 - reviewed_candidates / baseline_candidates`; it must be reported alongside recall so queue reduction cannot hide missed issues.
