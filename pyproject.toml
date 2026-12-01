@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "kalshi-market-integrity-scanner"
 version = "0.1.0"
-description = "Automated prediction-market contract validation with deterministic checks and human-reviewed semantic triage."
+description = "Scans public Kalshi market rules and metadata for inconsistencies and saves findings for review in SQLite."
 readme = "README.md"
 requires-python = ">=3.12"
 license = { file = "LICENSE" }
